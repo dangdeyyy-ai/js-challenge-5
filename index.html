@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>JS challenge 5</title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="/share/utils.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <div class="container">
+            <div class="title w7 f28">ROCK PAPER SCISSORS GAME</div>
+            <div class="flex-r j-even a-center content">
+                <div class="flex-c g20 c-center">
+                    <div class="w6 f24 text-center">You</div>
+                    <div class="w5 f40 text-center" id="you"></div>
+                    <div class="w5 f20 text-center">
+                        Score: <span id="yourScore">0</span>
+                    </div>
+                </div>
+                <div class="w7 f20" id="result">VS</div>
+                <div class="flex-c g20 c-center">
+                    <div class="w6 f24 text-center">Computer</div>
+                    <div class="w5 f40 text-center" id="comp"></div>
+                    <div class="w5 f20 text-center">
+                        Score: <span id="compScore">0</span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-r g10">
+                <button class="f40" data-emo="rock">👊</button>
+                <button class="f40" data-emo="paper">✋</button>
+                <button class="f40" data-emo="scissors">✌️</button>
+            </div>
+        </div>
+        <script src="/index.js"></script>
+    </body>
+</html>

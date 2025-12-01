@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100vh;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(46, 46, 46);
+    font-family: "be vietnam pro";
+}
+
+.container {
+    background-color: white;
+    border-radius: 4px;
+    max-width: 500px;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 1px 4px 15px 0 white;
+}
+
+.content {
+    width: 100%;
+}
+
+.title {
+    color: #23c483;
+}
+
+button {
+    width: 100px;
+    padding: 6px 0;
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 20px;
+    background-color: rgb(81, 90, 86);
+}
+
+button:hover {
+    background-color: #23c483;
+    box-shadow: 0px 15px 20px rgba(46, 229, 157, 0.4);
+    transform: translateY(-7px);
+}
+
+button:active {
+    transform: translateY(-1px);
+}
